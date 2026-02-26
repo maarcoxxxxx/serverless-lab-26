@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "6YYFmh0hdc0=",
+  "success": true,
+  "projectFilePath": "d:\\Marcos\\26-02-2026\\serverless-lab-26\\Ebook\\Net8\\LambdaSnsDdb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\amazon.lambda.apigatewayevents\\2.6.0\\amazon.lambda.apigatewayevents.2.6.0.nupkg.sha512",
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\amazon.lambda.core\\2.3.0\\amazon.lambda.core.2.3.0.nupkg.sha512",
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\amazon.lambda.serialization.systemtextjson\\2.3.0\\amazon.lambda.serialization.systemtextjson.2.3.0.nupkg.sha512",
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\awssdk.core\\3.7.300\\awssdk.core.3.7.300.nupkg.sha512",
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\awssdk.dynamodbv2\\3.7.300\\awssdk.dynamodbv2.3.7.300.nupkg.sha512",
+    "C:\\Users\\S2-PC00\\.nuget\\packages\\awssdk.simplenotificationservice\\3.7.300\\awssdk.simplenotificationservice.3.7.300.nupkg.sha512"
+  ],
+  "logs": []
+}
